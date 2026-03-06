@@ -72,7 +72,8 @@ defmodule SymphonyElixir.CLI do
 
   @spec usage_message() :: String.t()
   defp usage_message do
-    "Usage: symphony [--logs-root <path>] [--port <port>] [path-to-WORKFLOW.md]"
+    ack_flag = "--#{@acknowledgement_switch |> Atom.to_string() |> String.replace("_", "-")}"
+    "Usage: symphony #{ack_flag} [--logs-root <path>] [--port <port>] [path-to-WORKFLOW.md]"
   end
 
   @spec runtime_deps() :: deps()
