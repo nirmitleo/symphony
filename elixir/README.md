@@ -104,7 +104,9 @@ codex:
 
 You are working on a Linear issue {{ issue.identifier }}.
 
-Title: {{ issue.title }} Body: {{ issue.description }}
+Title: {{ issue.title }}
+
+Body: {{ issue.description }}
 ```
 
 Notes:
